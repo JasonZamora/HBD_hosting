@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños 😘</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff5f6d, #ffc371);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 500px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+            color: #fff;
+            animation: pop 1.2s ease;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            border: 3px solid #fff;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #fff;
+            color: #ff5f6d;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            background: #ffe3e6;
+        }
+
+        @keyframes pop {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎉 Feliz Cumpleaños 🎉</h1>
+        <h2>Que me bese el cumpleañero 😘</h2>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbHa7bLvIVlNVcIFnC5QMJm_vTOgvz9BbW5A&s" alt="Dos hombres besándose">
+
+        <p id="texto">
+            Hoy no se pregunta, hoy se besa 😏
+        </p>
+
+        <button onclick="cambiarTexto()">💋 Beso sorpresa</button>
+    </div>
+
+    <script>
+        function cambiarTexto() {
+            const frases = [
+                "Es tu cumple, no te puedes negar 😎",
+                "Un besito no se le niega a nadie 💋",
+                "Cumpleaños sin beso no cuenta 🎂",
+                "Después no digas que no te avisé 😏"
+            ];
+
+            const random = Math.floor(Math.random() * frases.length);
+            document.getElementById("texto").innerText = frases[random];
+        }
+    </script>
+
+</body>
+</html>
